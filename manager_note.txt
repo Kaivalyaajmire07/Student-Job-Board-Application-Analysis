@@ -1,0 +1,12 @@
+To: Data Team Manager
+Subject: Student job-board applications analysis (July–September 2026)
+
+The cleaned dataset contains 1,200 unique applications. Referral was the strongest source overall, generating 10.74 hires per 100 applications (13 hires from 121 applications). However, the best source varies by role category, so the overall result should not be applied uniformly. Role-level rates are based on relatively small counts in some categories; Finance, in particular, has very few hires.
+
+Applicants who completed all four application steps were shortlisted at 48.39% (403 applicants), compared with 9.28% for applicants completing zero to three steps (797 applicants). This is a difference of 39.10 percentage points. The association is strong, but it does not prove that completing the steps causes shortlisting.
+
+Among applicants who received a reply, paid roles had an average first-reply time of 3.22 days, compared with 7.62 days for unpaid roles. No-reply rates were 13.08% for paid roles and 29.61% for unpaid roles, a gap of 16.53 percentage points.
+
+Recommendation: promote referrals selectively by role, and review the application journey to identify where applicants abandon steps. Set a response-time target and monitor unpaid-role follow-up separately next month.
+
+Data cautions: six duplicate application IDs were exact duplicate rows and were removed. Fifteen missing source values were retained as “unknown,” not guessed. Blank reply days were treated as no reply yet, not as zero days; averages use replied applications only. The dataset is synthetic, and the observational comparisons do not establish causation.
